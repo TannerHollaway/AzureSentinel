@@ -45,7 +45,7 @@ This attack map shows all RDP and SMB failures, illustrating the persistent atte
 
 After addressing the incidents and identifying vulnerabilities, I began the process of hardening the environment by applying security best practices and Azure-specific recommendations.
 
-You can see the strengthening of the environment [here](https://github.com/TannerHollaway/Becoming-NIST-80053-compliant) and my incident response labs [here](https://github.com/TannerHollaway/Incident-Response).
+You can see the strengthening of the environment [here](https://github.com/TannerHollaway/Becoming-NIST-80053-compliant).
 
 ## Post-Remediation Analysis
 
